@@ -1,6 +1,8 @@
 # Virtual environment
 venv/
 
+dist/
+
 # Python cache
 __pycache__/
 *.pyc
@@ -11,3 +13,5 @@ __pycache__/
 # Build / dist
 build/
 dist/
+
+main.spec

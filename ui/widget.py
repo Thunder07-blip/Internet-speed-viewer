@@ -43,6 +43,7 @@ class SpeedWidget(QWidget):
 
         # ✅ Install event filter so dragging works over graph AND label
         self.graph.plot.installEventFilter(self)
+        self.graph.plot.viewport().installEventFilter(self)
         self.speed_label.installEventFilter(self)
 
     # -------- Event Filter for Dragging (Child Widgets) --------
