@@ -1,0 +1,7 @@
+{
+  "graph_window_minutes": 5,
+  "update_interval_sec": 1,
+  "units": "KB/s",
+  "theme": "dark",
+  "widget_opacity": 0.9
+}

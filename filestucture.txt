@@ -1,0 +1,24 @@
+internet-speed-viewer/
+│
+├── core/
+│   ├── __init__.py
+│   ├── sampler.py          # collects raw network bytes
+│   ├── calculator.py       # converts bytes → speed
+│   ├── buffer.py           # circular buffer (5 min)
+│
+├── ui/
+│   ├── __init__.py
+│   ├── main_window.py      # full app window
+│   ├── widget.py           # floating widget
+│   ├── graph.py            # graph wrapper
+│
+├── config/
+│   ├── settings.json       # saved user settings
+│   └── config_manager.py   # file handling
+│
+├── data/
+│   └── speed.log           # optional logging
+│
+├── main.py                 # entry point
+├── requirements.txt
+└── README.md
