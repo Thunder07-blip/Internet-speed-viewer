@@ -33,8 +33,12 @@ class SpeedGraph:
                     labels.append(f"{int(v / (1024*1024))}G")
                 elif v >= 1024:           # MB/s
                     labels.append(f"{int(v / 1024)}M")
+                elif v >= 1:
+                    labels.append(f"{int(v)}K")  
+                elif v == 0:
+                    labels.append(f"{int(v)}K")       
                 else:                     # KB/s
-                    labels.append(f"{int(v)}K")
+                    labels.append(f"{v:.2f}K")
             return labels
 
         axis.tickStrings = speed_formatter
