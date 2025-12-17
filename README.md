@@ -5,7 +5,6 @@ A lightweight cross-platform (Windows/Linux/macOS) floating internet speed widge
 ## Features
 - 10s sliding window graph
 - Always-on-top draggable widget
-- Resizable
 - Low RAM usage (~45MB)
 - Clean UI (no interaction on graph)
 
